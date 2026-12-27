@@ -1,0 +1,6 @@
+{
+  "name": "Director",
+  "description": "Clean dark-mode project workspace for organizing paired video and .ass plan files in local app storage, including native Android Kotlin & Jetpack Compose source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
